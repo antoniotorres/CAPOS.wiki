@@ -9,3 +9,5 @@ This wiki shows the meaning of the status codes that are send back through the s
 103 - Parameters Mismatch
 
 104 - Doesn't Exists
+
+200 - Successful Response
